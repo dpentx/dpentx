@@ -1,26 +1,7 @@
-<p align="center">
-  <a href="https://github.com/dpentx">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://kehribar.vercel.app/api/heatmap?theme=dark">
-      <img src="https://kehribar.vercel.app/api/heatmap?theme=light" width="380" align="top" alt="Commit etkinliği">
-    </picture>
-  </a>
-</p>
+## Selam! / Hi!
+Ben kendi halinde çeviri aracı ve NixOS üzerinde işe yarayabilecek uygulamalar geliştirmeye çalışan biriyim.
 
-<p align="center">
-  <a href="https://github.com/dpentx?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://kehribar.vercel.app/api/recent?theme=dark">
-      <img src="https://kehribar.vercel.app/api/recent?theme=light" width="380" align="top" alt="Son uğraşılan projeler">
-    </picture>
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/dpentx?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://kehribar.vercel.app/api/langs?theme=dark">
-      <img src="https://kehribar.vercel.app/api/langs?theme=light" width="380" align="top" alt="Şu dillerle uğraşıyor">
-    </picture>
-  </a>
-</p>
+I'm just someone trying to develop translation tools and applications that could work on NixOS.
 
 <p align="center">
   <a href="https://music.youtube.com/watch?v=EzeJVk0gDZ4">
