@@ -15,5 +15,12 @@ I'm just someone trying to develop translation tools and applications that could
       <source media="(prefers-color-scheme: dark)" srcset="https://kehribar.vercel.app/api/lastfm?theme=dark">
       <img src="https://kehribar.vercel.app/api/lastfm?theme=light" width="380" align="top" alt="last.fm now playing">
     </picture>
-  </a>
+  </a>&nbsp;&nbsp;
+  <a href="https://kehribar.vercel.app/api/endfield-uid">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://kehribar.vercel.app/api/endfield?theme=dark">
+    <img src="https://kehribar.vercel.app/api/endfield?theme=light" width="380" align="top" alt="Arknights: Endfield">
+  </picture>
+</a>
+
 </p>
