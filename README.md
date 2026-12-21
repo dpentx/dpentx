@@ -3,6 +3,12 @@ Ben kendi halinde çeviri aracı ve NixOS üzerinde işe yarayabilecek uygulamal
 
 I'm just someone trying to develop translation tools and applications that could work on NixOS.
 
+### Projeler / Projects
+
+- **[eptran](https://github.com/dpentx/eptran)** — hafif romanlar için açık kaynaklı, okur destekli Türkçe çeviri akışı: GitHub Actions üzerinde yapay zekâ çevirisi, okurların düzeltmeleriyle sürekli iyileşen bir kütüphane.
+  Oku: [eptran-web](https://eptran-web-virid.vercel.app) · Kütüphane: [eptran-library](https://github.com/dpentx/eptran-library) · [KOReader eklentisi](https://github.com/dpentx/eptran-library/tree/main/koreader)
+  <br><sub>An open-source, reader-assisted Turkish translation pipeline for light novels.</sub>
+
 <p align="center">
   <a href="https://music.youtube.com/watch?v=EzeJVk0gDZ4">
     <picture>
