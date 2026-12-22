@@ -5,8 +5,8 @@ I'm just someone trying to develop translation tools and applications that could
 
 ### Projeler / Projects
 
-- **[eptran](https://github.com/dpentx/eptran)** — hafif romanlar için açık kaynaklı, okur destekli Türkçe çeviri akışı: GitHub Actions üzerinde yapay zekâ çevirisi, okurların düzeltmeleriyle sürekli iyileşen bir kütüphane.
-  Oku: [eptran-web](https://eptran-web-virid.vercel.app) · Kütüphane: [eptran-library](https://github.com/dpentx/eptran-library) · [KOReader eklentisi](https://github.com/dpentx/eptran-library/tree/main/koreader)
+- <img src="logos/eptran.svg" width="18" height="18" alt=""> **[eptran](https://github.com/dpentx/eptran)** — hafif romanlar için açık kaynaklı, okur destekli Türkçe çeviri akışı: GitHub Actions üzerinde yapay zekâ çevirisi, okurların düzeltmeleriyle sürekli iyileşen bir kütüphane.
+  <br><img src="logos/eptran-web.svg" width="16" height="16" alt=""> Oku: [eptran-web](https://eptran-web-virid.vercel.app) · <img src="logos/eptran-library.svg" width="16" height="16" alt=""> Kütüphane: [eptran-library](https://github.com/dpentx/eptran-library) · [KOReader eklentisi](https://github.com/dpentx/eptran-library/tree/main/koreader)
   <br><sub>An open-source, reader-assisted Turkish translation pipeline for light novels.</sub>
 
 <p align="center">
